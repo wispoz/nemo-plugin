@@ -1,0 +1,9 @@
+[Nemo Action]
+Active=true
+Name=Отправить на сервер...
+Comment=Копировать выбранные объекты в другую папку или на сервер
+Exec=/home/wispoz/.local/bin/nemo-send-to-server.py %F
+Icon-Name=network-server
+Selection=notnone
+Extensions=any;
+Quote=double
